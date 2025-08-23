@@ -11,8 +11,10 @@ if str(num) == str(num)[::-1]:
 - A number is prime if divisible only by 1 and itself.
 - Formula: Check divisibility from 2 → sqrt(n).
 ```python
-n = 29
-is_prime = all(n % i != 0 for i in range(2, int(n**0.5)+1))
+def is_prime(n):
+    if n < 2:
+        return False
+    return all(n % i != 0 for i in range(2, int(n**0.5)+1))
 ```
 #
 ### 3. **What is Factorial (n!)?**
